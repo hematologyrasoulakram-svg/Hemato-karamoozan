@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102f63">
+  <meta name="description" content="منابع آموزشی کارورزان بخش خون">
+  <title>منابع آموزشی کارورزان بخش خون</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+    :root {
+      --navy:#102f63;
+      --blue:#174ea6;
+      --blue-light:#eaf1fc;
+      --ink:#19304d;
+      --muted:#64748b;
+      --paper:#fff;
+      --bg:#f3f6fb;
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; min-height:100vh; font-family:"Vazirmatn",Tahoma,sans-serif;
+      color:var(--ink);
+      background:radial-gradient(circle at 8% 10%,rgba(23,78,166,.10),transparent 25rem),
+                 linear-gradient(160deg,#f8faff,var(--bg));
+    }
+    .hero {
+      position:relative; overflow:hidden; padding:62px 20px 76px;
+      text-align:center; color:white; background:linear-gradient(125deg,#0b2048,#174ea6);
+    }
+    .hero::before,.hero::after {
+      content:""; position:absolute; border:1px solid rgba(255,255,255,.13);
+      border-radius:50%; pointer-events:none;
+    }
+    .hero::before { width:330px;height:330px;top:-210px;right:-80px; }
+    .hero::after { width:260px;height:260px;bottom:-205px;left:-40px; }
+    .hero-inner { position:relative;z-index:1;max-width:760px;margin:auto; }
+    .symbol {
+      display:inline-grid;place-items:center;width:66px;height:66px;margin-bottom:17px;
+      border:1px solid rgba(255,255,255,.28);border-radius:22px;
+      background:rgba(255,255,255,.12);font-size:32px;
+    }
+    h1 { margin:0;font-size:clamp(1.65rem,5vw,2.45rem);font-weight:800; }
+    .subtitle { margin:14px 0 0;color:rgba(255,255,255,.88);font-size:1rem;line-height:2; }
+    main { width:min(920px,calc(100% - 32px));margin:-28px auto 0;position:relative;z-index:2; }
+    .intro {
+      margin-bottom:20px;padding:17px 20px;border:1px solid #e1e9f5;border-radius:16px;
+      background:var(--paper);box-shadow:0 8px 26px rgba(16,47,99,.05);
+      color:#43566f;line-height:2;text-align:center;
+    }
+    .resources { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px; }
+    .card {
+      display:flex;align-items:center;gap:16px;min-height:145px;padding:22px;
+      border:1px solid #e3eaf5;border-radius:19px;background:var(--paper);
+      box-shadow:0 8px 24px rgba(16,47,99,.055);
+      transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+    }
+    .card:hover { transform:translateY(-4px);border-color:#b8cbed;box-shadow:0 14px 30px rgba(16,47,99,.10); }
+    .number {
+      flex:0 0 48px;width:48px;height:48px;display:grid;place-items:center;
+      border-radius:15px;color:var(--blue);background:var(--blue-light);
+      font-size:1.15rem;font-weight:800;
+    }
+    .card-content { min-width:0;flex:1; }
+    h2 { margin:0 0 13px;font-size:1.02rem;line-height:1.9;font-weight:700; }
+    .open-link {
+      display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:10px;
+      color:white;background:var(--blue);text-decoration:none;font-size:.86rem;font-weight:600;
+      transition:background .2s ease;
+    }
+    .open-link:hover { background:var(--navy); }
+    .open-link:focus-visible { outline:3px solid #9bb9e8;outline-offset:3px; }
+    footer { padding:38px 16px 26px;text-align:center;color:var(--muted);font-size:.85rem; }
+    @media(max-width:650px) {
+      .hero { padding:48px 18px 66px; }
+      .resources { grid-template-columns:1fr;gap:12px; }
+      .card { min-height:126px;padding:18px; }
+      main { width:min(calc(100% - 24px),480px); }
+      .intro { font-size:.92rem; }
+    }
+    @media(prefers-reduced-motion:reduce) { *,*::before,*::after { transition:none!important; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="symbol" aria-hidden="true">🩺</div>
+      <h1>منابع آموزشی کارورزان بخش خون</h1>
+      <p class="subtitle">با سلام و خوش‌آمدگویی خدمت کارورزان عزیز 🌹<br>دسترسی سریع به فایل‌ها و برنامه‌های آموزشی</p>
+    </div>
+  </header>
+  <main>
+    <div class="intro">کارورزان گرامی، برای مشاهده هر یک از منابع آموزشی، روی دکمه مربوط به آن کلیک کنید.</div>
+    <section class="resources" aria-label="فهرست منابع آموزشی">
+      <article class="card">
+        <div class="number">۱</div><div class="card-content">
+          <h2>آنچه کارورزان باید از بخش خون بیاموزند</h2>
+          <a class="open-link" href="https://docs.google.com/document/d/1KrSHAJh-wCL9DxB22FTqOGnICnd5U3oO/edit?usp=drivesdk&amp;ouid=107235414766541737187&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">مشاهده فایل <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="number">۲</div><div class="card-content">
+          <h2>طرح درس کارورزی هماتولوژی</h2>
+          <a class="open-link" href="https://docs.google.com/document/d/1UW_WvtLykPkOcYdnGFBDMW6k4nVPikNJ/edit?usp=drivesdk&amp;ouid=107235414766541737187&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">مشاهده فایل <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer>بیمارستان رسول • بخش هماتولوژی</footer>
+</body>
+</html>
